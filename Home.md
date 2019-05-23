@@ -1,3 +1,5 @@
+Welcome to the official wiki for the second sprint of BANGOUT.
+
 ## User Stories
 
 1. As an Instagram lover, I need a profile so that I can be distinguished from other people.
