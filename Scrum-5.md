@@ -8,10 +8,9 @@ Andrew - Present
 
 ## Jobs
 
-Hayden - Scrum Master and Product owner
+Hayden: Team & Scrum Master - Finish user stories
  
-Andrew - Team (Coder)
+Andrew: Team & Product owner - Finish user stories
 
 ## Review of Day
-h
-## Product Backlog
+In this scrum, we worked hard to complete the two user stories from the past scrum and were able to complete them.
