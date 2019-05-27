@@ -8,10 +8,12 @@ Andrew - Present
 
 ## Jobs
 
-Hayden - Scrum Master and Product owner
+Hayden: Team & Product Owner - Code last user stories & Wiki
  
-Andrew - Team (Coder)
+Andrew: Team & Scrum Master - Code last user stories & Wiki
 
 ## Review of Day
-h
+We began completing the user stories of creating a women's version of the site and creating a help page for feedback and complaints.
+
 ## Product Backlog
+Due to a large amount of CSS involved in the help page and the women's site, these user stories took longer than expected to do so they weren't completed.
