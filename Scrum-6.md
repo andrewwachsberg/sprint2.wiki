@@ -8,11 +8,12 @@ Andrew - Present
 
 ## Jobs
 
-Hayden - Scrum Master and Product owner
+Hayden - Final edits and wiki
  
-Andrew - Team (Coder)
+Andrew - Final edits
 
 ## Review of Day
-h
+In this scrum, we didn't actually have a user story to complete, besides the one that was scrapped early due to time and ability restrictions of being able to add a location on a map for where a fight will be. Because of this, we just made minor adjustments or alterations to the site in this 45 minute period.
+
 ## Product Backlog
 Nothing, because we finished the sprint 👍 
