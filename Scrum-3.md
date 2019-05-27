@@ -8,10 +8,9 @@ Andrew - Present
 
 ## Jobs
 
-Hayden - Scrum Master and Product owner
+Hayden - Team (Coder)
  
-Andrew - Team (Coder)
+Andrew - Scrum Master and Product owner 
 
 ## Review of Day
-h
-## Product Backlog
+In this scrum, Hayden began completing the user story of allowing someone to have their height and weight preset to their profile/post so that they don't have to always include it in their post. He was able to complete it, completing the user Story. Andrew updated the wiki and helped with the process of coding.
