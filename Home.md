@@ -1,3 +1,5 @@
+## Welcome
+
 Welcome to the official wiki for the second sprint of BANGOUT.
 
 ## User Stories
